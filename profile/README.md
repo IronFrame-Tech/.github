@@ -1,6 +1,6 @@
-# 🧩 Iron Frame
+# 🧩 Iron Frame - Empresa de Tecnologia - Mini Fábica de Software
 
-Este documento apresenta uma versão **organizada, sem repetições e completa** do plano de criação e operação de uma agência/serviço web focado em **sites, landing pages e pequenos sistemas**, com **manutenção recorrente** e **processos profissionais**.
+Plano de criação e operação de uma agência/serviço web focado em **sites, landing pages e pequenos sistemas**, com **manutenção recorrente** e **processos profissionais**.
 
 ---
 
@@ -67,6 +67,7 @@ Clientes normalmente **leigos em tecnologia**, que valorizam resultado e suporte
 
 * **Micro-fábrica de software especializada** em sites, landing pages e pequenos sistemas
 * Linguagem acessível, sem termos técnicos desnecessários
+* Não posso me posicionar como um "freela" para não me desvalorizar mas também não posso me apresentar como um especialista para manter a honestidade
 
 ### Comunicação ética
 
@@ -92,7 +93,7 @@ Clientes normalmente **leigos em tecnologia**, que valorizam resultado e suporte
 ```
 cliente-x-site
 ├── dev   # desenvolvimento e testes
-└── prod  # produção e deploy automático
+└── prod  # produção e deploy automático para o servço de hospedagem
 ```
 
 **Fluxo:**
@@ -151,6 +152,8 @@ cliente-x-site
 
 ## 6️⃣ Templates e Produtividade
 
+Para tornar o trabalho mais simples e a entrega mais rápida temos alguns modelos prontos para cada um dos nossos produtos. A ideia é escolher aquele que mais se adeque com o que o cliente busca.
+
 ### Templates base
 
 * Sites institucionais (3–5 modelos)
@@ -190,7 +193,13 @@ Inclui:
 * Atualizações
 * Backups
 * SLA básico
-* Procedimento de cancelamento
+* Procedimento de cancelamento;
+
+É muito importante construir alguns modelos de contrato padronizados:
+
+* Contrução do setup
+* Manutenção
+* COntrução do setup + Manutenção
 
 **Cancelamento:**
 
@@ -200,6 +209,8 @@ Inclui:
 ---
 
 ## 8️⃣ Estrutura de Preços (Exemplo)
+
+_Essa tabela de preços ainda é provisória._
 
 **Sites institucionais**
 
@@ -215,6 +226,10 @@ Inclui:
 
 * Setup: R$ 3.000+
 * Manutenção: R$ 300/mês
+
+### Cobranças
+
+Penso em fazer contratos semestrais com pagamentos mensais podendo ser cancelados por ambas as partes a qualquer momento. Em um primeiro momento acredito que possamos receber via PIX. Caso o cliente não pague até o prazo combinado preciso estimular formas de fazer essa cobrança. Nenhuma manutenção no site pode ser feita com inadinplencia. Além disso corro o risco do cliente se recusar a pagar se tivermos manutençãoe pentendentes.
 
 ---
 
@@ -235,7 +250,7 @@ Inclui:
 ## 🔟 Processo de Venda Inicial
 
 * Abordagem local (comércios, profissionais, indicações)
-* LinkedIn e WhatsApp
+* Instagram - preciso ciar uma conta e divulgar o projeto, posso preparar diversas postagens e deixar tudo agendado para um determinado período. Além disso devo ficar de olho na DM e no email da empresa para prospectar e aguardar novos cliente. Ainda não sei ao certo se devo usar o email da empresa ou meu whatsapp pessoal como canal de comunicação oficial.
 * Oferta clara:
 
 > “Site profissional com entrega rápida e manutenção inclusa.”
@@ -270,13 +285,3 @@ Após 10–20 clientes:
 > **Não venda código. Venda solução, segurança e tranquilidade.**
 
 ---
-
-## 📋 Checklist Final
-
-* Stack definido
-* Templates prontos
-* Escopo fechado
-* Preços definidos
-* Contrato criado
-* Portfólio publicado
-* Primeiro cliente conquistado
